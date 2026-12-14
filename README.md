@@ -57,8 +57,7 @@
 
 - #### **Option 1 — Download the EXE (recommended)**
 
-1. Go to the [**Releases**](https://github.com/scitboss/IP-Intelligence
-/releases) page
+1. Go to the [**Releases**](https://github.com/scitboss/IP-Intelligence/releases) page
 2. Download the latest **`IP-Intelligence.exe`**
 3. Double-click to run — **no installation required** ✅
 
